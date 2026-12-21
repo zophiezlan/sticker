@@ -45,7 +45,7 @@
     <PackageReference Include="Microsoft.ML.OnnxRuntime.DirectML" Version="1.24.4" />
     <!-- DXGI adapter enumeration, so we can target the highest-VRAM GPU rather
          than blindly using DXGI adapter 0 (often the iGPU on hybrid machines). -->
-    <PackageReference Include="Vortice.DXGI" Version="3.8.3" />
+    <PackageReference Include="Vortice.DXGI" Version="3.9.0" />
   </ItemGroup>
 
   <ItemGroup>
